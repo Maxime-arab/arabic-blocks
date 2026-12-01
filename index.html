@@ -24,15 +24,15 @@ button{font:inherit;cursor:pointer}
 #shopitems{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}#shopitems button{padding:10px;border:3px solid #8d6e63;border-radius:8px;background:#fff;font-size:16px}#shopitems i{display:block;width:36px;height:36px;margin:0 auto 4px;border:2px solid #333}#shopitems small{display:block;color:#666;font-size:12px}
 .tc{position:fixed;z-index:5;display:none;width:56px;height:56px;border-radius:50%;background:rgba(255,255,255,.5);border:3px solid #333;font-size:22px}
 @media(pointer:coarse){.tc{display:block}}
-#tf{left:70px;bottom:130px}#tb{left:70px;bottom:20px}#tl{left:10px;bottom:75px}#tr{left:130px;bottom:75px}#tj{right:20px;bottom:90px}#tp{right:20px;bottom:160px}#td{right:90px;bottom:90px}
+#tf{left:70px;bottom:130px}#tb{left:70px;bottom:20px}#tl{left:10px;bottom:75px}#tr{left:130px;bottom:75px}#tj{right:20px;bottom:90px}#tp{right:20px;bottom:160px}#td{right:90px;bottom:90px}#tk{right:90px;bottom:160px}
 </style></head><body>
 <div id="hud"><div>🔑 مفاتيح: <b id="keys">0</b> &nbsp; ⭐ إجابات صحيحة: <b id="score">0</b></div><div><button id="hq">❓ سؤال (Q)</button><button id="hs">🧱 متجر (B)</button><button id="hf">🕊 طيران (F)</button></div></div>
 <div id="cross"></div><div id="hotbar"></div><div id="toast"></div>
-<button class="tc" id="tf">⬆</button><button class="tc" id="tb">⬇</button><button class="tc" id="tl">⬅</button><button class="tc" id="tr">➡</button><button class="tc" id="tj">⤒</button><button class="tc" id="tp">🧱</button><button class="tc" id="td">⤓</button>
+<button class="tc" id="tf">⬆</button><button class="tc" id="tb">⬇</button><button class="tc" id="tl">⬅</button><button class="tc" id="tr">➡</button><button class="tc" id="tj">⤒</button><button class="tc" id="tp">🧱</button><button class="tc" id="td">⤓</button><button class="tc" id="tk">⛏</button>
 <div id="menu" class="ov" style="display:flex"><div class="card"><h1>⛏️ عالم المفاتيح</h1>
 <p>أجبْ عن أسئلة اللغة العربية، فتحصل على مفاتيح 🔑. استعمل المفاتيح لتشتري مكعبات وتبني بيتك وقلعتك!</p>
 <button class="big b" id="askq">❓ أجب عن سؤال واربح مفتاحًا</button><button class="big" id="play">▶ العب وابنِ</button><button class="big b" id="buy">🔑 اشترِ مكعبات بالمفاتيح</button>
-<p style="font-size:14px;text-align:right">الحاسوب: W A S D للمشي، المسافة للقفز، F أو المسافة مرتين للطيران (المسافة للصعود، Shift للنزول)، الفأرة للنظر، الزر الأيسر لهدم مكعب، الزر الأيمن لوضع مكعب، 1-9 لاختيار المكعب، Q سؤال، B متجر.<br>الهاتف: الأزرار على الشاشة، زر 🕊 للطيران (⤒ للصعود، ⤓ للنزول)، المس مرتين للهدم، زر 🧱 للبناء.</p>
+<p style="font-size:14px;text-align:right">الحاسوب: W A S D للمشي، المسافة للقفز، F أو المسافة مرتين للطيران (المسافة للصعود، Shift للنزول)، الفأرة للنظر، الزر الأيسر لهدم مكعب، الزر الأيمن لوضع مكعب، 1-9 لاختيار المكعب، Q سؤال، B متجر.<br>الهاتف: الأزرار على الشاشة، زر 🕊 للطيران (⤒ للصعود، ⤓ للنزول)، زر ⛏ أو المس مرتين للهدم، زر 🧱 للبناء.</p>
 <button class="big g" id="reset">البدء من جديد</button></div></div>
 <div id="quiz" class="ov"><div class="card"><div id="qt"></div><div id="qq"></div><div id="opts"></div><div id="fb"></div><button class="big" id="next" style="display:none">السؤال التالي ➡</button><button class="big g" id="closeq">رجوع للّعبة</button></div></div>
 <div id="shop" class="ov"><div class="card"><h1>🧱 المتجر</h1><p id="shopmsg"></p><div id="shopitems"></div><button class="big g" id="shopclose">رجوع</button></div></div>
